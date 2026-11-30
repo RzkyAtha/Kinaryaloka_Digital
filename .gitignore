@@ -4,7 +4,11 @@ node_modules/
 # Build output
 dist/
 
-# Vercel
+# Cloudflare
+.wrangler/
+.dev.vars
+
+# Vercel (legacy — sudah tidak dipakai)
 .vercel
 
 # Env

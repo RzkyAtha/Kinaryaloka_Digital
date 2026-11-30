@@ -13,6 +13,9 @@ export default defineConfig({
   },
   build: {
     target: 'es2020',
+    // public/Assets (huruf besar) akan menyatu dengan output 'assets' pada
+    // filesystem case-insensitive (Windows) → bundle rusak saat deploy.
+    assetsDir: 'static',
     cssCodeSplit: true,
     chunkSizeWarningLimit: 900,
     rollupOptions: {

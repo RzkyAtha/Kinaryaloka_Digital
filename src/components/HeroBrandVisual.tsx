@@ -258,7 +258,7 @@ export default function HeroBrandVisual() {
   }
 
   return (
-    <div className="relative w-full max-w-[440px] xs:max-w-[480px] sm:max-w-[520px] md:max-w-[560px] mx-auto lg:max-w-[600px] lg:mr-auto lg:ml-0">
+    <div className="relative w-full max-w-[440px] xs:max-w-[480px] sm:max-w-[520px] md:max-w-[560px] mx-auto lg:max-w-[400px] xl:max-w-[440px]">
       <div
         ref={boxRef}
         className="relative aspect-square [perspective:1200px]"

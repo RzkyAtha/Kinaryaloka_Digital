@@ -72,8 +72,8 @@ function TypewriterTitle() {
   }, [tick, isDeleting])
 
   return (
-    <div className="notranslate w-full min-h-[62px] sm:min-h-[82px] md:min-h-[100px] lg:min-h-[96px] flex items-center justify-center lg:justify-start" translate="no">
-      <h1 className="font-climate whitespace-nowrap text-[28px] sm:text-[38px] md:text-[50px] lg:text-[54px] text-[#2a2a2a] leading-[1.15]">
+    <div className="notranslate w-full min-h-[62px] sm:min-h-[82px] md:min-h-[100px] lg:min-h-[72px] flex items-center justify-center" translate="no">
+      <h1 className="font-climate whitespace-nowrap text-[28px] sm:text-[38px] md:text-[50px] lg:text-[44px] text-[#2a2a2a] leading-[1.15]">
         {displayText}
         <span className="text-[#F5C542]">{displayText.length === fullText.length ? currentPhrase.punctuation : ''}</span>
         <span className="inline-block w-[3px] h-[0.9em] bg-[#F5C542] ml-1 animate-pulse align-middle" />
@@ -87,13 +87,13 @@ export default function Hero() {
   const [showWhatsApp, setShowWhatsApp] = useState(false)
 
   return (
-    <section ref={sectionRef} className="bg-white pt-24 md:pt-16 lg:pt-16 pb-6 md:pb-10 lg:min-h-screen relative overflow-hidden w-full">
-      <div className="relative max-w-[1600px] mx-auto px-4 sm:px-8 lg:px-16 py-2 md:py-8">
-        <div className="flex flex-col lg:grid lg:grid-cols-2 gap-2 sm:gap-4 lg:gap-16 items-center w-full min-w-0">
+    <section ref={sectionRef} className="bg-white pt-24 md:pt-16 lg:pt-20 pb-6 md:pb-10 relative overflow-hidden w-full">
+      <div className="relative max-w-[1600px] mx-auto px-4 sm:px-8 lg:px-16 py-2 md:py-8 lg:py-4">
+        <div className="flex flex-col gap-2 sm:gap-4 lg:gap-2 items-center w-full min-w-0">
 
           {/* Isometric - shows on top on mobile */}
           <motion.div
-            className="relative w-full order-first lg:order-last min-w-0 -mt-4 -mb-6 sm:-mt-2 sm:-mb-4 lg:mt-0 lg:mb-0"
+            className="relative w-full max-w-[900px] order-first min-w-0 -mt-4 -mb-6 sm:-mt-2 sm:-mb-4 lg:mt-0 lg:mb-0"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
@@ -106,7 +106,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="space-y-4 md:space-y-8 order-last lg:order-first w-full min-w-0 mt-4 sm:mt-5 lg:mt-0 text-center lg:text-left lg:pl-32"
+            className="space-y-4 md:space-y-8 lg:space-y-5 order-last w-full min-w-0 mt-4 sm:mt-5 lg:-mt-8 text-center"
           >
             {/* Typewriter Title */}
             <TypewriterTitle />
@@ -122,7 +122,7 @@ export default function Hero() {
             </motion.p>
             {/* Description - desktop */}
             <motion.p
-              className="text-[#828282] hidden sm:block sm:text-[15px] md:text-[18px] lg:text-[15px] sm:max-w-[587px] lg:max-w-[460px] leading-relaxed text-justify lg:mx-0 sm:!mt-1"
+              className="text-[#828282] hidden sm:block sm:text-[15px] md:text-[18px] lg:text-[15px] sm:max-w-[587px] leading-relaxed text-center mx-auto sm:!mt-1"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.7 }}
@@ -132,7 +132,7 @@ export default function Hero() {
 
             {/* CTA Buttons */}
             <motion.div
-              className="flex flex-row justify-center sm:justify-start gap-2 sm:gap-3 md:gap-4 pt-1 md:pt-1 max-w-[300px] sm:max-w-none lg:max-w-[400px] mx-auto sm:mx-0"
+              className="flex flex-row justify-center gap-2 sm:gap-3 md:gap-4 lg:gap-2 pt-1 md:pt-1 max-w-[300px] sm:max-w-[400px] lg:max-w-[360px] mx-auto lg:!mt-2"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.8 }}
