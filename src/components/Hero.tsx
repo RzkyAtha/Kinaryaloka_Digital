@@ -88,6 +88,15 @@ export default function Hero() {
 
   return (
     <section ref={sectionRef} className="bg-white pt-24 md:pt-16 lg:pt-20 pb-6 md:pb-10 relative overflow-hidden w-full">
+      {/* Graffiti wordmark backdrop - faint brand texture behind hero content */}
+      <img
+        src="/Assets/grafiti2.webp"
+        alt=""
+        aria-hidden="true"
+        loading="eager"
+        decoding="async"
+        className="pointer-events-none absolute left-1/2 top-[54%] h-auto w-[90%] max-w-[960px] -translate-x-1/2 -translate-y-1/2 object-contain opacity-[0.08] select-none"
+      />
       <div className="relative max-w-[1600px] mx-auto px-4 sm:px-8 lg:px-16 py-2 md:py-8 lg:py-4">
         <div className="flex flex-col gap-2 sm:gap-4 lg:gap-2 items-center w-full min-w-0">
 
@@ -147,7 +156,6 @@ export default function Hero() {
                 >
                   <span>Ngobrol Dulu</span>
                 </motion.button>
-                <p className="text-[#999] text-xs text-center">Yuk, nanya-nanya dulu aja!</p>
               </div>
               <div className="flex-1 space-y-2">
                 <motion.button
@@ -159,7 +167,6 @@ export default function Hero() {
                 >
                   <span>Lihat Paket</span>
                 </motion.button>
-                <p className="text-transparent text-xs text-center select-none" aria-hidden="true">&nbsp;</p>
               </div>
             </motion.div>
           </motion.div>

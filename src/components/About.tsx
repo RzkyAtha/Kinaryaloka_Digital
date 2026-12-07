@@ -16,23 +16,13 @@ type ValueCard = {
 
 const valueCards: ValueCard[] = [
   {
-    title: 'PARTNER HANDAL',
-    subtitle: 'Hubungan Jangka Panjang',
-    badge: 'Support Berkelanjutan',
-    description: 'Kami tidak pergi setelah project selesai. Support dan komunikasi tetap berjalan.',
-    color: '#CA6029',
-    image: '/Assets/hand.webp',
-    art: '/Assets/PH.webp',
-    code: 'Selalu Ada',
-  },
-  {
     title: 'TEPAT SASARAN',
     subtitle: 'Solusi yang Relevan',
     badge: 'Riset Dulu, Baru Bangun',
     description: 'Kami tidak akan jual fitur sebanyak-banyaknya. Kami pelajari bisnis kamu dulu, baru bikin sistemnya.',
     color: '#A42D25',
     image: '/Assets/checklist.webp',
-    art: '/Assets/ST.webp',
+    art: '/Assets/ST2.webp',
     code: 'Selalu Sesuai',
   },
   {
@@ -42,8 +32,18 @@ const valueCards: ValueCard[] = [
     description: 'Semua yang kami bangun dirancang agar bisa dipakai sehari-hari, tanpa perlu teknikal tinggi.',
     color: '#26537E',
     image: '/Assets/comp.webp',
-    art: '/Assets/LT.webp',
+    art: '/Assets/LT2.webp',
     code: 'Selalu Efisien',
+  },
+  {
+    title: 'PARTNER HANDAL',
+    subtitle: 'Hubungan Jangka Panjang',
+    badge: 'Support Berkelanjutan',
+    description: 'Kami tidak pergi setelah project selesai. Support dan komunikasi tetap berjalan.',
+    color: '#CA6029',
+    image: '/Assets/hand.webp',
+    art: '/Assets/PH2.webp',
+    code: 'Selalu Ada',
   },
   {
     title: 'RINICAN AKURAT',
@@ -52,7 +52,7 @@ const valueCards: ValueCard[] = [
     description: 'Harga jelas, progress jelas, hasil jelas. Tidak ada biaya tersembunyi ataupun janji kosong.',
     color: '#1AA5AA',
     image: '/Assets/invoice.webp',
-    art: '/Assets/RA.webp',
+    art: '/Assets/RA2.webp',
     code: 'Selalu Terbuka',
   },
 ]
