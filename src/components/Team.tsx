@@ -209,7 +209,7 @@ export default function Team() {
   }
 
   return (
-    <section id="komitmen" className="bg-[#050510] py-20 md:py-32 relative overflow-hidden">
+    <section id="komitmen" className="bg-[#050510] py-12 md:py-16 relative overflow-hidden">
       {/* Mesh gradient background (desktop only for performance) */}
       <div className="absolute inset-0 pointer-events-none hidden md:block">
         <div
@@ -225,7 +225,7 @@ export default function Team() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-8 relative z-10">
         {/* Title */}
-        <div className="text-center mb-8 md:mb-12">
+        <div className="text-center mb-5 md:mb-8">
           <h2 className="font-climate text-[30px] md:text-[48px] text-white tracking-tight">
             Komitmen Kami
           </h2>
@@ -237,7 +237,7 @@ export default function Team() {
         {/* -- Card deck - CSS-composited transitions, no per-frame JS -- */}
         <div
           className="relative flex items-center justify-center select-none"
-          style={{ height: CARD_H + 90, perspective: 1400 }}
+          style={{ height: CARD_H + 50, perspective: 1400 }}
         >
           {cards.map((card, i) => {
             const pos = getPos(i, active)
@@ -345,7 +345,7 @@ export default function Team() {
         </div>
 
         {/* Dot indicators */}
-        <div className="mt-6 flex items-center justify-center gap-3">
+        <div className="mt-4 flex items-center justify-center gap-3">
           {cards.map((card, i) => (
             <button
               key={card.title}

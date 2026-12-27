@@ -52,10 +52,10 @@ function ImgCard({
 /* ══════════════════════════════════════════════════ */
 export default function MarketplaceExodus() {
   return (
-    <section id="marketplace-vs-website" className="relative overflow-hidden py-14 md:py-24 lg:py-28" style={{ background: C.bg }}>
+    <section id="marketplace-vs-website" className="relative overflow-hidden py-10 md:py-14 lg:py-16" style={{ background: C.bg }}>
       <div className="relative z-10 mx-auto max-w-[1220px] px-4 sm:px-6 lg:px-8">
         {/* -- Header -- */}
-        <div className="mx-auto mb-9 max-w-2xl text-center md:mb-14">
+        <div className="mx-auto mb-8 max-w-2xl text-center md:mb-10">
           <h2 className="font-climate text-[22px] leading-[1.2] text-white sm:text-[30px] lg:text-[38px]">
             Kamu Harus Punya Identitas
           </h2>
@@ -76,17 +76,6 @@ export default function MarketplaceExodus() {
           {/* SHOWCASE - Beda Brand Beda Gaya (wide) */}
           <ImgCard src="/Assets/BBBG.webp" alt="Beda brand beda gaya - color palette, logo, typography" spanClass="order-1 lg:order-none col-span-2 md:col-span-2" contain />
 
-          {/* COMPANY PROFILE - full width */}
-          <ImgCard src="/Assets/WCP.webp" alt="Website company profile adalah identitas profesional bisnismu" spanClass="order-2 lg:order-none col-span-2 md:col-span-2 lg:col-span-4" contain />
-
-        </div>
-
-        {/* COMPANY PROFILE benefits - 2×2 on mobile, 4-across on desktop */}
-        <div className="mt-3.5 grid grid-cols-2 items-center gap-3.5 md:mt-4 md:gap-4 lg:grid-cols-4">
-          <ImgCard src="/Assets/kontak.webp" alt="Kontak Resmi" contain radiusClass="rounded-lg md:rounded-xl" />
-          <ImgCard src="/Assets/ditemukan.webp" alt="Ditemukan di Internet" contain radiusClass="rounded-lg md:rounded-xl" />
-          <ImgCard src="/Assets/porto.webp" alt="Portofolio & Legalitas" contain radiusClass="rounded-lg md:rounded-xl" />
-          <ImgCard src="/Assets/kredibilitas.webp" alt="Kredibilitas Instan" contain radiusClass="rounded-lg md:rounded-xl" />
         </div>
       </div>
     </section>

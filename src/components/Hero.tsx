@@ -95,7 +95,7 @@ export default function Hero() {
         aria-hidden="true"
         loading="eager"
         decoding="async"
-        className="pointer-events-none absolute left-1/2 top-[54%] h-auto w-[90%] max-w-[960px] -translate-x-1/2 -translate-y-1/2 object-contain opacity-[0.08] select-none"
+        className="pointer-events-none absolute left-1/2 top-[54%] h-auto w-[90%] max-w-[960px] -translate-x-1/2 -translate-y-1/2 object-contain opacity-[0.05] select-none"
       />
       <div className="relative max-w-[1600px] mx-auto px-4 sm:px-8 lg:px-16 py-2 md:py-8 lg:py-4">
         <div className="flex flex-col gap-2 sm:gap-4 lg:gap-2 items-center w-full min-w-0">

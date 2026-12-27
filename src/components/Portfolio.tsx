@@ -286,7 +286,7 @@ export default function Portfolio() {
               transition={{ duration: 0.3, ease: 'easeOut' }}
               className="mt-10 md:mt-14"
             >
-          <div className="-mx-3 flex flex-wrap justify-center gap-3 pb-2 sm:mx-0 sm:gap-4">
+          <div className="-mx-3 flex flex-wrap justify-start gap-3 pb-2 sm:mx-0 sm:gap-4">
             {projects.map((p) => {
               const isSel = p.id === selectedId
               return (
@@ -297,7 +297,7 @@ export default function Portfolio() {
                     setSelectedId((prev) => (prev === p.id ? null : p.id))
                   }
                   whileTap={{ scale: 0.97 }}
-                  className="group relative h-[320px] w-[calc(50%-6px)] shrink-0 cursor-pointer overflow-hidden rounded-[20px] border-4 border-white bg-white text-left transition-all duration-300 sm:aspect-[3/4] sm:h-auto sm:w-[300px] sm:rounded-[30px] sm:border-[6px]"
+                  className="group relative h-[320px] w-[calc(50%-6px)] shrink-0 cursor-pointer overflow-hidden rounded-[20px] border-4 border-white bg-white text-left transition-all duration-300 sm:aspect-[3/4] sm:h-auto sm:w-[calc(50%-8px)] sm:rounded-[30px] sm:border-[6px] lg:aspect-auto lg:h-[368px] lg:w-[calc(25%-12px)]"
                   style={{
                     boxShadow: isSel
                       ? `0 0 0 2px ${p.color}, 0 14px 32px ${p.color}38, 0 4px 12px rgba(0,0,0,0.10)`

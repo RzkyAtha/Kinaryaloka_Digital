@@ -65,6 +65,9 @@ const PILLARS: {
 
 const DRAW = { duration: 1.2, ease: 'easeInOut' as const }
 
+/** Flat-top hexagon silhouette for the pillar chips. */
+const CHIP_CLIP = 'polygon(14% 0, 86% 0, 100% 50%, 86% 100%, 14% 100%, 0 50%)'
+
 /** Scale/rotate SVG shapes around the viewBox centre. */
 const ORIGIN = { transformBox: 'view-box', transformOrigin: 'center' } as const
 
@@ -391,9 +394,9 @@ export default function HeroBrandVisual() {
                   onPointerEnter={() => focus(p.id)}
                   onFocus={() => focus(p.id)}
                   onClick={() => focus(p.id, true)}
-                  className="inline-block max-w-full rounded-xl border bg-[#141414] px-3.5 py-2.5 outline-none sm:px-4 sm:py-3"
+                  className="inline-block max-w-full bg-[#141414] px-5 py-3 outline-none sm:px-6 sm:py-3.5"
                   style={{
-                    borderColor: 'rgba(255,255,255,0.12)',
+                    clipPath: CHIP_CLIP,
                     boxShadow: '0 4px 14px rgba(42,42,42,0.22)',
                     opacity: isActive(p.id) ? 0 : 1,
                     transition: 'opacity 200ms ease',
